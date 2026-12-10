@@ -35,18 +35,18 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
-    "@microsoft/api-documenter": "7.30.7",
-    "@microsoft/api-extractor": "7.58.9",
+    "@microsoft/api-documenter": "7.30.21",
+    "@microsoft/api-extractor": "7.58.13",
     "@arethetypeswrong/cli": "0.18.5",
     "@types/node": "^25.5.0",
     "@typescript-eslint/eslint-plugin": "^8.63.0",
     "@typescript-eslint/parser": "^8.63.0",
-    "@vitest/coverage-v8": "4.1.11",
-    "eslint": "9.39.4",
-    "prettier": "3.9.5",
-    "publint": "0.3.21",
+    "@vitest/coverage-v8": "4.1.12",
+    "eslint": "9.39.5",
+    "prettier": "3.9.10",
+    "publint": "0.3.25",
     "typescript": "^6.0.2",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   },
   "repository": {
     "type": "git",
