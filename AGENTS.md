@@ -6,7 +6,7 @@ This package owns client error normalization, deduplication, reporting, and repo
 
 ## Source map and contracts
 
-`src/pipeline.ts` is the public entry point and `src/` contains package behavior. `package.json` and its exports define the public contract; `docs/` and `scripts/` contain API and package checks. Preserve transport-independent error semantics and avoid turning reporting into command retry logic.
+`src/index.ts` is the package-root entry and maps to `dist/index.js`; `src/pipeline.ts` is the feature module exposed through the `./pipeline` subpath. `src/` contains package behavior, and `package.json` defines the public contract. `docs/` and `scripts/` contain API and package checks. Preserve transport-independent error semantics and avoid turning reporting into command retry logic.
 
 ## Verification
 
